@@ -1,15 +1,15 @@
 {
-  "name": "claude-cli-dynamic-tutorial",
+  "name": "tinkerbench",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Tinkerbench: change a Claude Code setting, watch a simulated session react, take the real config files home.",
+  "description": "Interactive story about customizing Claude Code: change a setting, watch a simulated session react and take the real config files home. Built with React, GSAP and Vite.",
   "homepage": "https://tinkerbench.netlify.app/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mahimnxt23/claude-cli-dynamic-tutorial.git"
+    "url": "git+https://github.com/mahimnxt23/tinkerbench.git"
   },
-  "bugs": "https://github.com/mahimnxt23/claude-cli-dynamic-tutorial/issues",
+  "bugs": "https://github.com/mahimnxt23/tinkerbench/issues",
   "license": "MIT",
   "scripts": {
     "dev": "vite",
