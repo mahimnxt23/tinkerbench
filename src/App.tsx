@@ -10,7 +10,7 @@ import { PartsMap, useMap } from './ui/PartsMap'
 import { ProgressProvider } from './state/progress'
 import { ToastProvider } from './ui/Toast'
 
-const REPO = 'https://github.com/mahimnxt23/claude-cli-dynamic-tutorial'
+const REPO = 'https://github.com/mahimnxt23/tinkerbench'
 
 function Nav({ path }: { path: string }) {
   const [open, setOpen] = useState(false)
